@@ -1,8 +1,8 @@
 {
-  "name": "nolan-starter-theme",
+  "name": "wordpress-tailwind-starter-theme",
   "version": "1.0.0",
   "private": true,
-  "description": "WordPress starter theme with Alpine.js + Tailwind CSS + esbuild",
+  "description": "WordPress starter theme with Tailwind CSS, Alpine.js, esbuild and BerlinDB",
   "license": "GPL-2.0-or-later",
   "scripts": {
     "build:css": "npx tailwindcss@3 -i src/input.css -o assets/tailwind.css --minify",

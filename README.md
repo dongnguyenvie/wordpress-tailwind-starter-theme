@@ -1,6 +1,30 @@
-# Nolan Starter Theme
+# WordPress Tailwind Starter Theme
 
-WordPress starter theme with Alpine.js, Tailwind CSS, esbuild, and BerlinDB.
+[![WordPress](https://img.shields.io/badge/WordPress-6.7-21759B?logo=wordpress&logoColor=white)](https://wordpress.org)
+[![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Alpine.js](https://img.shields.io/badge/Alpine.js-3-8BC0D0?logo=alpinedotjs&logoColor=white)](https://alpinejs.dev)
+[![esbuild](https://img.shields.io/badge/esbuild-bundler-FFCF00?logo=esbuild&logoColor=black)](https://esbuild.github.io)
+[![BerlinDB](https://img.shields.io/badge/ORM-BerlinDB-555)](https://github.com/berlindb/core)
+[![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-blue.svg)](LICENSE)
+[![Vibe coding ready](https://img.shields.io/badge/vibe%20coding-ready-8A2BE2)](#built-for-vibe-coding-and-ai-agents)
+[![AGENTS.md](https://img.shields.io/badge/AGENTS.md-included-blue)](AGENTS.md)
+
+**A modern WordPress starter theme and boilerplate with Tailwind CSS, Alpine.js and esbuild: dark mode, PJAX page
+transitions, a REST API base controller, BerlinDB custom tables and a modular PSR-4 PHP architecture.**
+
+Use it to start a custom WordPress theme, a client site or a WordPress-based app without the jQuery and page-builder
+weight. It is ready for vibe coding with AI agents. Click **Use this template** on GitHub, run the search & replace
+below, then build.
+
+## Built for vibe coding and AI agents
+
+Made to be built with Claude Code, Cursor, Codex, Copilot or any coding agent:
+
+- [`AGENTS.md`](AGENTS.md) (and [`CLAUDE.md`](CLAUDE.md)): layout, conventions and the recipes for a new module, a
+  new Alpine store and a new page, which the agent reads first
+- One pattern everywhere: Module → Service → Controller → BerlinDB table, so generated code has a known place
+- Small, fast builds (`npm run build`) give the agent quick feedback
 
 ## Quick Start
 
@@ -16,7 +40,7 @@ Find and replace across all files:
 
 | Find | Replace with | Context |
 |---|---|---|
-| `nolan-starter-theme` | `your-theme-name` | folder name, package.json |
+| `wordpress-tailwind-starter-theme` | `your-theme-name` | folder name, package.json |
 | `starter-theme` | `your-theme` | text domain (PHP strings) |
 | `starter_theme_` | `your_theme_` | PHP function prefix |
 | `StarterTheme` | `YourTheme` | PHP namespace |
@@ -24,8 +48,8 @@ Find and replace across all files:
 | `starter/v1` | `yourprefix/v1` | REST API namespace |
 | `starterData` | `yourData` | JS localized object |
 | `starter-` | `your-` | CSS/JS id prefixes, localStorage key, DB table prefix |
-| `Nolan Starter Theme` | `Your Theme Name` | display name in style.css |
-| `nolan/starter-theme` | `your/theme-name` | composer.json package name |
+| `WordPress Tailwind Starter Theme` | `Your Theme Name` | display name in style.css |
+| `dongnguyenvie/wordpress-tailwind-starter-theme` | `your/theme-name` | composer.json package name |
 
 ## Stack
 
@@ -51,7 +75,7 @@ Find and replace across all files:
 ## File Structure
 
 ```
-nolan-starter-theme/
+wordpress-tailwind-starter-theme/
 ├── assets/                          # Compiled output
 │   ├── app.min.js
 │   └── tailwind.css
@@ -168,3 +192,7 @@ ActionLogService::log( 0, 'cron_cleanup', '', 0, 'Expired records purged', ['cou
 - esbuild JS bundling (IIFE) + Tailwind CSS purging
 - Lazy loading + async decoding on all images
 - Accessible skip-to-content link
+
+## License
+
+[GPL-2.0-or-later](LICENSE), like WordPress itself. © 2026 Dong Nguyen (Nolan)

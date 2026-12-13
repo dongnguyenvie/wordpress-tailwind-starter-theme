@@ -1,4 +1,4 @@
-// Nolan Starter Theme — JS bundle entry point
+// WordPress Tailwind Starter Theme — JS bundle entry point
 // Import order matters: theme-api.js must be first so helpers are available
 
 import './theme-api.js';
