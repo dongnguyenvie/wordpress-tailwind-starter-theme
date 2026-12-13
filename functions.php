@@ -1,6 +1,6 @@
 <?php
 /**
- * Nolan Starter Theme functions and definitions
+ * WordPress Tailwind Starter Theme functions and definitions
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  * @package StarterTheme

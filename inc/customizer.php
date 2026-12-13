@@ -1,6 +1,6 @@
 <?php
 /**
- * Nolan Starter Theme Customizer
+ * WordPress Tailwind Starter Theme Customizer
  *
  * @package StarterTheme
  */

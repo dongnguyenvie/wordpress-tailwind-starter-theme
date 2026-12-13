@@ -1,6 +1,6 @@
 {
-  "name": "nolan/starter-theme",
-  "description": "WordPress starter theme with Alpine.js, Tailwind CSS, and esbuild",
+  "name": "dongnguyenvie/wordpress-tailwind-starter-theme",
+  "description": "WordPress starter theme with Tailwind CSS, Alpine.js, esbuild and BerlinDB",
   "type": "wordpress-theme",
   "license": "GPL-2.0-or-later",
   "autoload": {
